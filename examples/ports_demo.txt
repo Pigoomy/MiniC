@@ -1,0 +1,5 @@
+# 仅用于演示配置与测试，不是 Minisys-RV 的真实或建议端口映射。
+# NAME             ADDRESS     WIDTH  ACCESS
+EXAMPLE_INPUT      0x2000      16     r
+EXAMPLE_OUTPUT     0x2002      16     w
+EXAMPLE_CONTROL    0x2004      16     rw
