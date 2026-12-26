@@ -1,0 +1,47 @@
+# Minisys-RV 现行标准 MMIO 端口目录 (供 minic --ports 加载)
+# 格式: NAME        ADDRESS     WIDTH  ACCESS
+
+# 1. 8位7段共阳数码管控制器 (0xFFFFFC00)
+DISP_LOW            0xFFFFFC00  16     rw
+DISP_HIGH           0xFFFFFC02  16     rw
+DISP_CTRL           0xFFFFFC04  16     rw
+
+# 2. 4x4矩阵键盘扫描消抖控制器 (0xFFFFFC10)
+KEY_DATA            0xFFFFFC10  16     r
+KEY_STATUS          0xFFFFFC12  16     r
+
+# 3. 双16位定时/计数器 CNT0 / CNT1 (0xFFFFFC20)
+TIMER0_CSR          0xFFFFFC20  16     rw
+TIMER1_CSR          0xFFFFFC22  16     rw
+TIMER0_VAL          0xFFFFFC24  16     rw
+TIMER1_VAL          0xFFFFFC26  16     rw
+
+# 4. 16位PWM脉冲宽度调制控制器 (0xFFFFFC30)
+PWM_MAX             0xFFFFFC30  16     rw
+PWM_CMP             0xFFFFFC32  16     rw
+PWM_CTRL            0xFFFFFC34  16     rw
+
+# 5. 通用异步串口控制器 UART (0xFFFFFC40)
+UART_DATA           0xFFFFFC40  16     rw
+UART_STATUS         0xFFFFFC42  16     r
+UART_BAUD           0xFFFFFC44  16     rw
+
+# 6. 16位看门狗控制器 WDT (0xFFFFFC50)
+WDT_FEED            0xFFFFFC50  16     w
+WDT_CTRL            0xFFFFFC52  16     rw
+
+# 7. 24位红黄绿LED输出控制器 (0xFFFFFC60)
+LED_LOW             0xFFFFFC60  16     rw
+LED_HIGH            0xFFFFFC62  16     rw
+
+# 8. 24位拨码开关与十字按键输入控制器 (0xFFFFFC70)
+SW_LOW              0xFFFFFC70  16     r
+SW_HIGH             0xFFFFFC72  16     r
+BTN_DATA            0xFFFFFC74  16     r
+
+# 9. 可编程中断控制器 PIC (0xFFFFFC80)
+PIC_PENDING         0xFFFFFC80  16     r
+PIC_ENABLE          0xFFFFFC82  16     rw
+PIC_GROUP           0xFFFFFC84  16     rw
+PIC_ACK             0xFFFFFC86  16     w
+PIC_TOP             0xFFFFFC88  16     r
