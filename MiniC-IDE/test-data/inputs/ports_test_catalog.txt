@@ -1,0 +1,5 @@
+# Tiny catalogue used only by the parser unit test
+# NAME        ADDRESS     WIDTH  ACCESS
+LED_LOW       0xFFFFFC60  16     rw
+_SPACE_PORT   0xFFFFFC00  16     rw
+BROKEN_LINE

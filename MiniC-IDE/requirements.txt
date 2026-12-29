@@ -1,0 +1,3 @@
+# MiniC IDE uses only the Python 3.12 standard library.
+# There are no third-party packages to install for the application or its tests.
+# Tkinter/Tcl-Tk must be available with the Python installation (verified on this machine).
